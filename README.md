@@ -4,7 +4,7 @@ Sanjagh MCP (`sanjagh-mcp`) is an unofficial, read-only Model Context Protocol s
 
 ![Sanjagh MCP for Iranian home service prices and specialist listings](assets/banner.png)
 
-[For AI agents](#for-ai-agents) · [Example prompts](#example-prompts) · [Quick start](#quick-start) · [Tools](#tools) · [FAQ](#faq) · [فارسی](#فارسی) · [Sources](#sources)
+[For AI agents](#for-ai-agents) · [Example prompts](#example-prompts) · [Quick start](#quick-start) · [Tools](#tools) · [FAQ](#faq) · [فارسی](#فارسی) · [License](#license)
 
 ## For AI agents
 
@@ -88,13 +88,6 @@ A city can have specialist listings with an empty neighborhood selector. Check `
 - <span lang="fa" dir="rtl">چند متخصص نظافت منزل در مشهد پیدا کن و لینک پروفایل و امتیازشان را نشان بده.</span>
 - <span lang="fa" dir="rtl">سنجاق برای نظافت منزل در تهرانسر صفحهٔ جداگانه دارد؟ اگر دارد، لینک آن را بده.</span>
 
-## Sources
-
-- [Sanjagh service catalog](https://sanjaghapp.com/catalog) for service names, categories, and links.
-- [Home cleaning prices](https://sanjaghapp.com/price/نظافت-منزل) and [rug washing prices](https://sanjaghapp.com/price/قالیشویی) for price tables and seasonal charts.
-- [Mashhad home cleaning listing](https://sanjaghapp.com/order/مشهد/نظافت-منزل) for an example of public specialist cards.
-- [Tehran home cleaning neighborhood selector](https://sanjaghapp.com/reborn-api/exp/api/hoods/v1/getHoods?zoneSlug=تهران&serviceSlug=نظافت-منزل) for an example of the public JSON response.
-
 ## Development
 
 Run from the `sanjagh-mcp` directory:
@@ -108,4 +101,6 @@ uv build --wheel
 
 The tests use local fixtures and run without calling Sanjagh.
 
-Brand mark from the [provider’s Café Bazaar listing](https://cafebazaar.ir/app/pro.sanjagh.client).
+## License
+
+Licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE). For commercial licensing, contact [Sepehr Radmard](https://github.com/sepehr071).

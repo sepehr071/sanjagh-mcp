@@ -3,6 +3,8 @@ name = "sanjagh-mcp"
 version = "0.1.0"
 description = "Unofficial read-only MCP server for Sanjagh's Iranian home services catalog, price tables, and specialist listings."
 readme = "README.md"
+license = "PolyForm-Noncommercial-1.0.0"
+license-files = ["LICENSE"]
 requires-python = ">=3.10"
 dependencies = [
     "beautifulsoup4>=4.12,<5",
